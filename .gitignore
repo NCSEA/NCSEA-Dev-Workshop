@@ -1,0 +1,13 @@
+frontend/build
+frontend/node_modules
+api/__pycache__
+.venv
+venv
+.DS_Store
+.env
+data/__pycache__
+*.pdf
+.vscode
+uploads/
+
+notebooks/__pycache__/
