@@ -48,11 +48,15 @@ const App = () => {
   }
 
   const suggestedQueries = [
-    'What is required to start drawings for a new project?',
-    "How to do version control of drawings?",
-    'What is company policy for RFIs?',
-    'How should construction progress be documented?',
-    'How are non-conformance issues identified and resolved during construction?'
+    'What is a quick way to calculate the required area of steel reinforcement for concrete beams?',
+    "What are the benefits of japanese wood joinery?",
+    "Where should we plan opening in two-way slab?",
+    "What are the things to consider for creating opening in existing structure?",
+    // 'What is required to start drawings for a new project?',
+    // "How to do version control of drawings?",
+    // 'What is company policy for RFIs?',
+    // 'How should construction progress be documented?',
+    // 'How are non-conformance issues identified and resolved during construction?'
   ]
 
   return (

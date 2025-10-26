@@ -6,7 +6,6 @@ venv
 .DS_Store
 .env
 data/__pycache__
-*.pdf
 .vscode
 uploads/
 
